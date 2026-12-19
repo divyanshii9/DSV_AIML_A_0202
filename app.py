@@ -1,7 +1,6 @@
 import pandas as pd
 import numpy as np
 
-
 # Load Dataset
 df = pd.read_excel("netflix_titles.xlsx")
 
