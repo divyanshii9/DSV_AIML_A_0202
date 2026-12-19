@@ -3,7 +3,7 @@ import numpy as np
 
 
 # Load Dataset
-df = pd.read_excel("Netflix_Dataset.xlsx")
+df = pd.read_excel("netflix_titles.xlsx")
 
 # 1. Head
 print("\n----- HEAD -----")
