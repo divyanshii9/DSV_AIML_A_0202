@@ -1,57 +1,60 @@
+import streamlit as st
 import pandas as pd
 import numpy as np
+
+st.title("Netflix Data Analysis")
 
 # Load Dataset
 df = pd.read_excel("netflix_titles.xlsx")
 
 # 1. Head
-print("\n----- HEAD -----")
-print(df.head())
+st.header("1. Head")
+st.dataframe(df.head())
 
 # 2. Tail
-print("\n----- TAIL -----")
-print(df.tail())
+st.header("2. Tail")
+st.dataframe(df.tail())
 
 # 3. Sample
-print("\n----- SAMPLE -----")
-print(df.sample(5))
+st.header("3. Sample")
+st.dataframe(df.sample(5))
 
 # 4. Shape
-print("\n----- SHAPE -----")
-print(df.shape)
+st.header("4. Shape")
+st.write(df.shape)
 
 # 5. Info
-print("\n----- INFO -----")
-df.info()
+st.header("5. Info")
+st.write(df.info())
 
 # 6. Describe
-print("\n----- DESCRIBE -----")
-print(df.describe())
+st.header("6. Describe")
+st.write(df.describe())
 
 # 7. Complete Description
-print("\n----- COMPLETE DESCRIPTION -----")
-print(df.describe(include="all"))
+st.header("7. Complete Description")
+st.write(df.describe(include="all"))
 
 # 8. Columns
-print("\n----- COLUMNS -----")
-print(df.columns)
+st.header("8. Columns")
+st.write(df.columns)
 
 # 9. Data Types
-print("\n----- DATA TYPES -----")
-print(df.dtypes)
+st.header("9. Data Types")
+st.write(df.dtypes)
 
 # 10. Missing Values
-print("\n----- MISSING VALUES -----")
-print(df.isnull().sum())
+st.header("10. Missing Values")
+st.write(df.isnull().sum())
 
-# 11. Total Missing Values
-print("\n----- TOTAL NULL VALUES -----")
-print(df.isnull().sum().sum())
+# 11. Total Null Values
+st.header("11. Total Null Values")
+st.write(df.isnull().sum().sum())
 
-# 12. Duplicate Values
-print("\n----- DUPLICATES -----")
-print(df.duplicated().sum())
+# 12. Duplicates
+st.header("12. Duplicates")
+st.write(df.duplicated().sum())
 
 # 13. Unique Values
-print("\n----- UNIQUE VALUES -----")
-print(df.nunique())
+st.header("13. Unique Values")
+st.write(df.nunique())
